@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env/
+env.bak/
+venv.bak/
+
+# Project Specific
+dataset/*
+!dataset/.gitkeep
+unknown_faces/*
+!unknown_faces/.gitkeep
+logs/*
+!logs/.gitkeep
+attendance.csv
+dlib_error.txt
+*.log
+screenshot_*.jpg
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

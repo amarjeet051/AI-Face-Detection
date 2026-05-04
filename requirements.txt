@@ -1,0 +1,26 @@
+# ─────────────────────────────────────────────────────────────────
+#  Face Detection & Recognition System – Requirements
+#  Install with:  pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────
+
+# Core computer-vision library
+opencv-python>=4.9.0
+
+# Face detection & recognition (wraps dlib's deep metric learning model)
+face-recognition>=1.3.0
+
+# Numerical computing (required by face_recognition internally)
+numpy>=1.26.0
+
+# dlib is a dependency of face_recognition (C++ compiled wheel)
+# On Windows, install the pre-built wheel first (see README).
+# dlib>=19.24.0 # Handled by dlib-bin
+
+# Image conversion for Tkinter GUI (cv2 BGR → PIL → PhotoImage)
+Pillow>=10.0.0
+
+# ─────────────────────────────────────────────────────────────────
+#  Optional: if you plan to use CNN model instead of HOG
+#  (requires CUDA-enabled dlib for real speed gains)
+# ─────────────────────────────────────────────────────────────────
+# cmake>=3.27.0
